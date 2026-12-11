@@ -1,5 +1,7 @@
 Python ATM Management System
 A simple command-line ATM project made with Python and JSON. The project demonstrates how to read and update account information stored in a JSON file.
+
+
 Features
 - PIN verification
 - Check account balance
