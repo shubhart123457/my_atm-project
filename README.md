@@ -12,6 +12,8 @@ Features
 - View a mini statement of transactions
 - Save updated balance and transaction history in the JSON file
 Project Files
+
+
 File	Description
 main.py	Contains the Python code for the ATM menu and its functions.
 atm_data.json	Stores the account holder's name, PIN, balance, and transaction history.
@@ -20,6 +22,8 @@ atm_data.json	Stores the account holder's name, PIN, balance, and transaction hi
 Requirements
 - Python 3
 - No external libraries are required. The project uses Python's built-in json module.
+
+- 
 How to Run
 1. Download or clone this repository.
 2. Keep main.py and atm_data.json in the same folder.
@@ -29,12 +33,16 @@ How to Run
 6. Run:
    python main.py
 7. Enter the PIN stored in atm_data.json to access the ATM menu.
+
+   
 ATM Menu
 1. Check Balance
 2. Deposit Money
 3. Withdraw Money
 4. Mini Statement
 5. Exit
+
+
 Concepts Used
 - Python functions
 - Conditional statements (if, elif, else)
